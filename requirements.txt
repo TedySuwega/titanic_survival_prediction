@@ -1,0 +1,41 @@
+# Core Dependencies
+pandas==2.3.3
+numpy==2.3.4
+scikit-learn==1.7.2
+
+# API
+fastapi==0.121.0
+uvicorn[standard]==0.38.0
+pydantic==2.12.4
+pydantic-settings==2.11.0
+python-multipart==0.0.18
+
+# Visualization (for EDA and model evaluation)
+matplotlib==3.10.7
+seaborn==0.13.2
+
+# Model Persistence
+joblib==1.5.2
+
+# Jupyter (for notebooks)
+jupyter==1.1.1
+ipykernel==7.1.0
+
+# Utilities
+python-dotenv==1.0.1
+
+# Testing
+pytest==8.3.4
+pytest-cov==6.0.0
+httpx==0.28.1
+
+# Code Quality
+black==24.10.0
+flake8==7.1.1
+mypy==1.14.1
+
+# Logging
+python-json-logger==4.0.0
+
+# HTTP client (for health checks)
+requests==2.32.5
